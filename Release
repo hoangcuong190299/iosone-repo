@@ -1,0 +1,24 @@
+Origin: iOS One Manager
+Label: iOS One Manager
+Suite: stable
+Version: 1.0
+Codename: stable
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: ioscpy device packages for iOS One Manager
+Date: Wed, 23 Dec 2026 16:50:24 GMT
+MD5Sum:
+ dc2ad00839b9f41e62c8e0431ea4327c             1314 Packages
+ 05f3f265d20121ec949dee002162ee75              681 Packages.bz2
+ 3c74e9e6933e205f14e5c7529586d1de              554 Packages.gz
+ 1a15af7ef1ff9bbc7ad5ef6947797930              620 Packages.xz
+SHA1:
+ 5cceb61ec8fae9d936c6ad1c889b6553f30e1e0c             1314 Packages
+ 9d6de5c246e49a8bfd68d2eeb47905110690e5e2              681 Packages.bz2
+ 07b66750b1b949ba686b239e5ad7b5f3a9f94179              554 Packages.gz
+ 861651b26bc4de1739cb34ea51b2a0f33f5fe54b              620 Packages.xz
+SHA256:
+ d6a675ec5b43495f90a41bb560df7752924e2cb1d9b5af9f6096376e99cdf16d             1314 Packages
+ 880a402bd05869e34284079fa701e36fe48dfd1cb6de7059fd1029359921bcca              681 Packages.bz2
+ 87dab9f6f2f116abd81aa15754faf0b35e2279f4a0222940330b8f1d70218a0d              554 Packages.gz
+ 468fc31a8fc34d8fbb9aa326ea3e75e2cfa331a2501b9567aaf852bb5b0a7891              620 Packages.xz
