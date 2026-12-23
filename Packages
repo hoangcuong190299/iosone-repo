@@ -1,36 +1,19 @@
 Package: com.ioscpy.device
 Name: ioscpy
-Description: Local iOS One Manager build with negotiated USB video settings HEVC and split video transport.
-Maintainer: Lautaro Villarreal Culic' <lautaro@lautarovculic.com>
-Author: Lautaro Villarreal Culic' <lautaro@lautarovculic.com>
-Section: Tweaks
-Depends: ellekit | mobilesubstrate, firmware (>= 14.0)
-Homepage: https://lautarovculic.com
-Architecture: iphoneos-arm64
-Version: 0.1.8
-Installed-Size: 672
-Filename: ./debs/com.ioscpy.device_0.1.8_iphoneos-arm64.deb
-Size: 64602
-MD5sum: fbc15e8b55b6d276105c212122e80cb2
-SHA1: adb63c43304dd9ce1ca2ab1cf0fde5cd003e7c76
-SHA256: d100fb712f97e8b9ac7ee50822396d452102e41a8d66c25a92666e0a2fe631ec
-
-Package: com.ioscpy.device
-Name: ioscpy
-Description: Local iOS One Manager build with negotiated USB video settings HEVC and split video transport.
+Description: Local iOS One Manager build with negotiated USB video settings and HEVC.
 Maintainer: Lautaro Villarreal Culic' <lautaro@lautarovculic.com>
 Author: Lautaro Villarreal Culic' <lautaro@lautarovculic.com>
 Section: Tweaks
 Depends: ellekit | mobilesubstrate, firmware (>= 14.0)
 Homepage: https://lautarovculic.com
 Architecture: iphoneos-arm
-Version: 0.1.8
-Installed-Size: 672
-Filename: ./debs/com.ioscpy.device_0.1.8_iphoneos-arm.deb
-Size: 64520
-MD5sum: 526d7a3e5f445b5c268d71ee86342639
-SHA1: 621f4cdf925b13184f05790f26982088976be5ac
-SHA256: 9fccb380f18bc6c02f9670791f77b113f5eac8dcc7511d206f46000f8bcb394a
+Version: 0.1.7
+Installed-Size: 640
+Filename: ./debs/com.ioscpy.device_0.1.7_iphoneos-arm.deb
+Size: 55618
+MD5sum: 7699bbfd87687970e1e796a583a7c35b
+SHA1: cb2f5c77f5138ac9ba76b478bf48cbdd95bcf25d
+SHA256: 0fd6d79440a503a1027eeb63ad26fadb3a7ac562d35c6262a5bbe3e7a96e9939
 
 Package: com.ioscpy.device
 Name: ioscpy
@@ -48,21 +31,4 @@ Size: 55710
 MD5sum: 3a9c022226d5965a5f23be46f3d169a0
 SHA1: fe070db52fecd4ee2dea92b5f47851478a64a1ff
 SHA256: fd38c3ef8d4d826088933dc3dc41c8d66136f52d7b6884524cfc6d43845142e5
-
-Package: com.ioscpy.device
-Name: ioscpy
-Description: Local iOS One Manager build with negotiated USB video settings and HEVC.
-Maintainer: Lautaro Villarreal Culic' <lautaro@lautarovculic.com>
-Author: Lautaro Villarreal Culic' <lautaro@lautarovculic.com>
-Section: Tweaks
-Depends: ellekit | mobilesubstrate, firmware (>= 14.0)
-Homepage: https://lautarovculic.com
-Architecture: iphoneos-arm
-Version: 0.1.7
-Installed-Size: 640
-Filename: ./debs/com.ioscpy.device_0.1.7_iphoneos-arm.deb
-Size: 55618
-MD5sum: 7699bbfd87687970e1e796a583a7c35b
-SHA1: cb2f5c77f5138ac9ba76b478bf48cbdd95bcf25d
-SHA256: 0fd6d79440a503a1027eeb63ad26fadb3a7ac562d35c6262a5bbe3e7a96e9939
 
