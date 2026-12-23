@@ -6,19 +6,19 @@ Codename: stable
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: ioscpy device packages for iOS One Manager
-Date: Wed, 23 Dec 2026 16:50:24 GMT
+Date: Wed, 23 Dec 2026 17:40:59 GMT
 MD5Sum:
- dc2ad00839b9f41e62c8e0431ea4327c             1314 Packages
- 05f3f265d20121ec949dee002162ee75              681 Packages.bz2
- 3c74e9e6933e205f14e5c7529586d1de              554 Packages.gz
- 1a15af7ef1ff9bbc7ad5ef6947797930              620 Packages.xz
+ 300ff41beaa908960e052ce938850c24             2672 Packages
+ ecf83d9400055187b32ec89e59b6aa23              953 Packages.bz2
+ 2e303d37c9a22c24fd73dc3aa828f175              796 Packages.gz
+ 1fbc5cccc7a2a88f9b4d5d91b1613044              816 Packages.xz
 SHA1:
- 5cceb61ec8fae9d936c6ad1c889b6553f30e1e0c             1314 Packages
- 9d6de5c246e49a8bfd68d2eeb47905110690e5e2              681 Packages.bz2
- 07b66750b1b949ba686b239e5ad7b5f3a9f94179              554 Packages.gz
- 861651b26bc4de1739cb34ea51b2a0f33f5fe54b              620 Packages.xz
+ 68b2770d563724e0354eaccc4f75dd3e47bc11b3             2672 Packages
+ cbf646e63ca15ffafe7c7dba0c90f9e6f9d44254              953 Packages.bz2
+ 06e2b074d121490a56d9050ee2220ae004b0343c              796 Packages.gz
+ a29d697a6c81ec47308a0a0f0dbd276ef49b6dde              816 Packages.xz
 SHA256:
- d6a675ec5b43495f90a41bb560df7752924e2cb1d9b5af9f6096376e99cdf16d             1314 Packages
- 880a402bd05869e34284079fa701e36fe48dfd1cb6de7059fd1029359921bcca              681 Packages.bz2
- 87dab9f6f2f116abd81aa15754faf0b35e2279f4a0222940330b8f1d70218a0d              554 Packages.gz
- 468fc31a8fc34d8fbb9aa326ea3e75e2cfa331a2501b9567aaf852bb5b0a7891              620 Packages.xz
+ 8bad2dd7a558e9e530a5228c1e5ef985ecff243d81d69a7f6b543d6fd48a906c             2672 Packages
+ 5bce4e354753a9d3516af1ae619a5e24888d548249c0cfd06cd068c5f02cdd66              953 Packages.bz2
+ 59aa5e7e3e654bc6c10c091afca9776547fbc4377d8947c5a8ab8a8d4ea0d971              796 Packages.gz
+ 31fe4115e73d7cb34fd3b01fe1fe71f90832705b131f1b6df4da27b79cdf1a52              816 Packages.xz
