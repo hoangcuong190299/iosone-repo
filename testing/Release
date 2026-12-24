@@ -1,0 +1,24 @@
+Origin: iOS One Manager Testing
+Label: iOS One Manager Testing
+Suite: testing
+Version: 1.0
+Codename: testing
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: Optional trial of ioscpy 0.1.8-1 reliable split transport
+Date: Thu, 24 Dec 2026 15:21:44 GMT
+MD5Sum:
+ b74a3a6e31a9cbf22ccc534837f58f57             1366 Packages
+ d4d8e5868dd07cca1958e2e61f943b25              693 Packages.bz2
+ cb358581f735c164213b52920d0843f2              567 Packages.gz
+ dcea9f546c6e81ec05c29c2251a2f8bf              632 Packages.xz
+SHA1:
+ e95ee2687aad7cce3454181ad58e8f82df058714             1366 Packages
+ 9b765087c3cab2812928380326108f72d92e4370              693 Packages.bz2
+ f6e9a45cecf5e32051c9db28633a1970b74a3794              567 Packages.gz
+ d8d07d99a0dac09c231d9ac0070dce75b1da5354              632 Packages.xz
+SHA256:
+ 9129e3454bfdd16008d04111448df8adf38047e394eedc5ad984609735d1cfb3             1366 Packages
+ 7d893f701f021eafd6d51259f49d68b987fa9662135a8650d3d6fec359d7429f              693 Packages.bz2
+ bd2a18e5b38fc74f8486c868ce4eab84f324460c82ad27a54ea0ae6fa2f38ada              567 Packages.gz
+ 5028a94a704404e1eb4109c30c1eff5148720b6dccf734cb2bb402fbaff4baf2              632 Packages.xz
